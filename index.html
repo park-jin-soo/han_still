@@ -1,0 +1,1105 @@
+
+<!DOCTYPE html>
+
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>한결스틸 &amp; 분체 - 맞춤 프레임 견적</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0f66bd",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass-card {
+            background: rgba(28, 33, 39, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .segmented-control input:checked + span {
+            background-color: #101922;
+            color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen pb-40">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 z-50 glass-card px-4 py-3 flex items-center justify-between border-b border-white/5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">precision_manufacturing</span>
+<div>
+<h1 class="text-sm font-bold leading-none tracking-tight">한결스틸 &amp; 분체</h1>
+<p class="text-[10px] text-slate-400 uppercase tracking-widest mt-0.5">Steel Frame Estimator</p>
+</div>
+</div>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<main class="max-w-[480px] mx-auto px-4 pt-6 space-y-6">
+<!-- 규격품 선택 -->
+<div class="glass-card rounded-xl p-5 border-l-4 border-primary">
+<h3 class="text-lg font-bold text-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined">shopping_cart</span>
+업소용 규격품 선택
+</h3>
+
+<!-- 수정통 부착가능 프레임 -->
+<div class="mb-4">
+<p class="text-sm font-semibold text-slate-300 mb-3">🔹 수정통 부착가능 프레임</p>
+
+<!-- 참고 이미지 -->
+<div class="mb-3 bg-[#1c2127] rounded-lg p-3 border border-slate-700">
+<img src="https://i.ibb.co/XZn8t5kV/AOI-d-ZA1uq-Fv-Ft-Hp-je3hc19c8n-ES5.jpg" alt="수저통 부착가능 프레임 참고 이미지" class="w-full h-auto rounded-lg object-contain">
+<p class="text-center text-xs text-slate-400 mt-2">💡 수저통 부착 홈이 있는 프레임 (위 이미지는 참고용 입니다.)</p>
+</div>
+
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-[#1c2127] rounded-lg p-4 border border-slate-700 hover:border-primary transition-all cursor-pointer" onclick="addStandardProduct('storage-2')">
+<div class="text-center">
+<p class="text-xs font-semibold text-slate-400 mb-2">2인</p>
+<p class="text-xs text-primary font-bold mb-1">700 이하 × 700 이하 × 680</p>
+<p class="text-lg font-black text-green-400">₩28,000</p>
+<p class="text-xs text-slate-500 mt-2">30×20각 / 40각 다리</p>
+</div>
+</div>
+<div class="bg-[#1c2127] rounded-lg p-4 border border-slate-700 hover:border-primary transition-all cursor-pointer" onclick="addStandardProduct('storage-4')">
+<div class="text-center">
+<p class="text-xs font-semibold text-slate-400 mb-2">4인</p>
+<p class="text-xs text-primary font-bold mb-1">1180 이하 × 700 이하 × 680</p>
+<p class="text-lg font-black text-green-400">₩35,000</p>
+<p class="text-xs text-slate-500 mt-2">30×20각 / 40각 다리</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 기본형 테이블 프레임 -->
+<div class="mb-4">
+<p class="text-sm font-semibold text-slate-300 mb-3">🔹 기본형 테이블 프레임</p>
+
+<!-- 참고 이미지 -->
+<div class="mb-3 bg-[#1c2127] rounded-lg p-3 border border-slate-700">
+<img src="https://i.ibb.co/ZpVJSB8b/unnamed.jpg" alt="기본형 테이블 프레임 참고 이미지" class="w-full h-auto rounded-lg object-contain">
+<p class="text-center text-xs text-slate-400 mt-2">💡 기본형 테이블 프레임 (위 이미지는 참고용 입니다.)</p>
+</div>
+
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-[#1c2127] rounded-lg p-4 border border-slate-700 hover:border-primary transition-all cursor-pointer" onclick="addStandardProduct('basic-2')">
+<div class="text-center">
+<p class="text-xs font-semibold text-slate-400 mb-2">2인</p>
+<p class="text-xs text-primary font-bold mb-1">700 이하 × 700 이하 × 680</p>
+<p class="text-lg font-black text-green-400">₩28,000</p>
+<p class="text-xs text-slate-500 mt-2">30×20각 / 40각 다리</p>
+</div>
+</div>
+<div class="bg-[#1c2127] rounded-lg p-4 border border-slate-700 hover:border-primary transition-all cursor-pointer" onclick="addStandardProduct('basic-4')">
+<div class="text-center">
+<p class="text-xs font-semibold text-slate-400 mb-2">4인</p>
+<p class="text-xs text-primary font-bold mb-1">1180 이하 × 700 이하 × 680</p>
+<p class="text-lg font-black text-green-400">₩35,000</p>
+<p class="text-xs text-slate-500 mt-2">30×20각 / 40각 다리</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="text-xs text-slate-400 space-y-1 border-t border-slate-700 pt-3">
+<p>• 분체도장: 블랙(기본) / 화이트(가로 사이즈별 +₩3,000~₩30,000)</p>
+<p>• 클릭하면 견적서에 추가됩니다</p>
+</div>
+</div>
+
+<!-- Header Section -->
+<header class="mb-6">
+<h2 class="text-2xl font-bold tracking-tight">맞춤 제작 프레임 규격 입력 <span class="text-primary text-sm font-normal ml-1">(mm)</span></h2>
+<p class="text-slate-400 text-sm mt-1">원하시는 규격을 입력하시면 실시간 견적이 산출됩니다.</p>
+</header>
+
+<!-- 배송 안내 -->
+<div class="mb-6 bg-gradient-to-r from-orange-500/20 to-red-500/20 border-2 border-orange-500 rounded-xl p-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-orange-400 text-3xl flex-shrink-0">local_shipping</span>
+<div>
+<p class="text-orange-300 font-bold text-base mb-1">⚠️ 배송 안내</p>
+<p class="text-slate-200 text-sm leading-relaxed">
+<span class="font-semibold text-red-400">택배 배송 불가합니다.</span><br>
+<span class="text-slate-300">• 방문 수령</span> 또는 <span class="text-slate-300">• 화물용달 배송</span>만 가능합니다.
+</p>
+</div>
+</div>
+</div>
+<!-- Input Cards: Width -->
+<section class="space-y-4">
+<div class="glass-card rounded-xl p-5">
+<div class="flex items-center justify-between mb-4">
+<label class="text-base font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">straighten</span>
+                        가로 (Width)
+                    </label>
+</div>
+<input id="width-input" class="w-full bg-[#1c2127] border border-slate-700 rounded-lg h-14 px-4 text-xl font-bold focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="예: 1200" type="number" min="100" max="5000" value="1200" oninput="updateEstimate()"/>
+<p class="text-xs text-slate-500 mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">info</span>
+권장 범위: 300mm ~ 3000mm
+</p>
+<div class="mt-4">
+<p class="text-xs text-slate-400 mb-2 font-medium">각관 사이즈 선택 (Pipe Size)</p>
+<div class="flex bg-[#111418] p-1 rounded-lg segmented-control">
+<label class="flex-1 cursor-pointer" title="가벼운 용도 (권장 하중: ~30kg)">
+<input checked="" class="hidden" name="width-size" type="radio" value="30x20" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">30X20</span>
+</label>
+<label class="flex-1 cursor-pointer" title="일반 용도 (권장 하중: ~50kg)">
+<input class="hidden" name="width-size" type="radio" value="30x30" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">30X30</span>
+</label>
+<label class="flex-1 cursor-pointer" title="중량 용도 (권장 하중: ~100kg)">
+<input class="hidden" name="width-size" type="radio" value="40x40" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">40X40</span>
+</label>
+<label class="flex-1 cursor-pointer" title="고하중 용도 (권장 하중: ~150kg)">
+<input class="hidden" name="width-size" type="radio" value="50x50" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">50X50</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Input Cards: Depth -->
+<div class="glass-card rounded-xl p-5">
+<div class="flex items-center justify-between mb-4">
+<label class="text-base font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">square_foot</span>
+                        세로 (Depth)
+                    </label>
+</div>
+<input id="depth-input" class="w-full bg-[#1c2127] border border-slate-700 rounded-lg h-14 px-4 text-xl font-bold focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="예: 600" type="number" min="100" max="3000" value="600" oninput="updateEstimate()"/>
+<p class="text-xs text-slate-500 mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">info</span>
+권장 범위: 300mm ~ 2000mm
+</p>
+<div class="mt-4">
+<p class="text-xs text-slate-400 mb-2 font-medium">각관 사이즈 선택 (Pipe Size)</p>
+<div class="flex bg-[#111418] p-1 rounded-lg segmented-control">
+<label class="flex-1 cursor-pointer" title="가벼운 용도 (권장 하중: ~30kg)">
+<input checked="" class="hidden" name="depth-size" type="radio" value="30x20" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">30X20</span>
+</label>
+<label class="flex-1 cursor-pointer" title="일반 용도 (권장 하중: ~50kg)">
+<input class="hidden" name="depth-size" type="radio" value="30x30" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">30X30</span>
+</label>
+<label class="flex-1 cursor-pointer" title="중량 용도 (권장 하중: ~100kg)">
+<input class="hidden" name="depth-size" type="radio" value="40x40" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">40X40</span>
+</label>
+<label class="flex-1 cursor-pointer" title="고하중 용도 (권장 하중: ~150kg)">
+<input class="hidden" name="depth-size" type="radio" value="50x50" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">50X50</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Input Cards: Height -->
+<div class="glass-card rounded-xl p-5">
+<div class="flex items-center justify-between mb-4">
+<label class="text-base font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">height</span>
+                        다리 높이
+                    </label>
+<span class="text-xs text-slate-500 font-normal">(조절발 20mm 포함한 전체높이)</span>
+</div>
+<input id="height-input" class="w-full bg-[#1c2127] border border-slate-700 rounded-lg h-14 px-4 text-xl font-bold focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="예: 750" type="number" min="100" max="2000" value="750" oninput="updateEstimate()"/>
+<p class="text-xs text-slate-500 mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">info</span>
+권장 범위: 300mm ~ 1200mm (일반 책상: 700-750mm)
+</p>
+<div class="mt-4">
+<p class="text-xs text-slate-400 mb-2 font-medium">각관 사이즈 선택 (Pipe Size)</p>
+<div class="flex bg-[#111418] p-1 rounded-lg segmented-control">
+<label class="flex-1 cursor-pointer" title="일반 용도 (권장 하중: ~50kg)">
+<input class="hidden" name="height-size" type="radio" value="30x30" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">30X30</span>
+</label>
+<label class="flex-1 cursor-pointer" title="중량 용도 (권장 하중: ~100kg)">
+<input checked="" class="hidden" name="height-size" type="radio" value="40x40" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">40X40</span>
+</label>
+<label class="flex-1 cursor-pointer" title="고하중 용도 (권장 하중: ~150kg)">
+<input class="hidden" name="height-size" type="radio" value="50x50" onchange="updateEstimate()"/>
+<span class="flex items-center justify-center h-9 text-xs font-medium text-slate-400 rounded-md transition-all">50X50</span>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Color Selection -->
+<section class="space-y-4">
+<h3 class="text-lg font-bold">분체 도장 색상 선택</h3>
+<div class="grid grid-cols-2 gap-3">
+<label class="relative cursor-pointer group">
+<input checked="" class="peer hidden" name="color-pick" type="radio" value="black-matte" onchange="updateEstimate()"/>
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl border-2 border-slate-800 peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+<div class="size-12 rounded-full bg-black shadow-inner border border-white/10 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-gradient-to-tr from-zinc-900 to-zinc-800 opacity-80"></div>
+</div>
+<span class="text-sm font-semibold">검정색 무광</span>
+<span class="text-xs text-slate-500">기본 가격</span>
+</div>
+<div class="absolute top-2 right-2 scale-0 peer-checked:scale-100 transition-transform">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+</div>
+</label>
+<label class="relative cursor-pointer group">
+<input class="peer hidden" name="color-pick" type="radio" value="white-gloss" onchange="updateEstimate()"/>
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl border-2 border-slate-800 peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+<div class="size-12 rounded-full bg-white shadow-inner border border-slate-200 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-gradient-to-tr from-slate-100 to-white"></div>
+</div>
+<span class="text-sm font-semibold">화이트 유광</span>
+<span id="white-gloss-price-label" class="text-xs text-slate-500">+3,000원</span>
+</div>
+<div class="absolute top-2 right-2 scale-0 peer-checked:scale-100 transition-transform">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+</div>
+</label>
+</div>
+</section>
+<!-- Add to Cart Button -->
+<section class="mb-4">
+<button onclick="addCustomProduct()" class="w-full bg-primary text-white font-bold rounded-lg py-4 px-6 shadow-lg shadow-primary/20 hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+견적서에 추가하기
+</button>
+</section>
+
+<!-- Reinforcement Options -->
+<section class="space-y-4">
+<h3 class="text-lg font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">construction</span>
+보강대 추가 (선택사항)
+</h3>
+<div class="grid grid-cols-2 gap-3">
+<!-- 상부 보강대 -->
+<div class="glass-card rounded-xl p-4">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg">horizontal_rule</span>
+<div>
+<p class="text-sm font-semibold">상부 보강대</p>
+<p class="text-xs text-slate-500">1개당 +4,000원</p>
+</div>
+</div>
+<div class="flex items-center bg-[#111418] rounded-lg p-1 border border-slate-800">
+<button onclick="changeReinforcement('top', -1)" class="size-8 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<input id="top-reinforcement" type="number" min="0" max="10" value="0" class="w-12 text-center font-bold bg-transparent border-0 outline-none" oninput="updateEstimate()" readonly/>
+<button onclick="changeReinforcement('top', 1)" class="size-8 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 다리(하부) 보강대 -->
+<div class="glass-card rounded-xl p-4">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg">vertical_align_center</span>
+<div>
+<p class="text-sm font-semibold">다리(하부) 보강대</p>
+<p class="text-xs text-slate-500">1세트(2개) +15,000원</p>
+</div>
+</div>
+<div class="flex items-center bg-[#111418] rounded-lg p-1 border border-slate-800">
+<button onclick="changeReinforcement('leg', -1)" class="size-8 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<input id="leg-reinforcement" type="number" min="0" max="10" value="0" class="w-12 text-center font-bold bg-transparent border-0 outline-none" oninput="updateEstimate()" readonly/>
+<button onclick="changeReinforcement('leg', 1)" class="size-8 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Estimate Section -->
+<section id="estimate-breakdown" class="space-y-4 mt-8">
+<div class="glass-card rounded-xl p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">description</span>
+상세 견적서
+</h3>
+<button onclick="clearCart()" class="text-xs text-slate-400 hover:text-red-400 transition-colors">전체 삭제</button>
+</div>
+
+<!-- 제품 목록 -->
+<div id="cart-items" class="space-y-3 mb-6"></div>
+
+<!-- 배송 안내 (장바구니) -->
+<div class="mb-4 bg-gradient-to-r from-orange-500/15 to-red-500/15 border border-orange-500/50 rounded-lg p-3">
+<div class="flex items-center gap-2 justify-center">
+<span class="material-symbols-outlined text-orange-400 text-xl">info</span>
+<p class="text-orange-300 text-xs font-semibold">
+택배 배송 불가 | 방문수령 또는 화물용달만 가능
+</p>
+</div>
+</div>
+
+<!-- 부가세 포함 옵션 -->
+<div class="flex items-center justify-center gap-2 mb-3 pb-3 border-b border-slate-700">
+<label class="flex items-center gap-2 cursor-pointer">
+<input type="checkbox" id="include-vat" onchange="updateCartDisplay()" class="w-4 h-4 rounded border-slate-600 bg-[#1c2127] text-primary focus:ring-primary focus:ring-offset-0">
+<span class="text-sm text-slate-300">부가세(VAT 10%) 포함</span>
+</label>
+</div>
+
+<!-- 최종 금액 -->
+<div class="space-y-3 bg-primary/10 rounded-lg p-4 border-t-2 border-primary">
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold">총 금액</span>
+<span id="cart-total-price" class="text-3xl font-black text-primary">₩0</span>
+</div>
+<p id="vat-notice" class="text-center text-xs text-slate-400 mt-2">※ 부가세 및 운송비 별도</p>
+</div>
+</div>
+</section>
+
+<!-- Address Footer -->
+<footer class="pt-10 pb-10 text-center space-y-2">
+<div class="flex justify-center gap-3 mt-6 max-w-sm mx-auto px-4">
+<!-- 전화번호 배너 -->
+<div class="flex-1 glass-card rounded-xl p-4 border border-slate-700">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">call</span>
+<p class="text-sm font-bold text-white">010-7707-4497</p>
+</div>
+</div>
+
+<!-- 카카오톡 배너 -->
+<a href="https://open.kakao.com/o/sO9dw7Ug" target="_blank" class="flex-1 glass-card rounded-xl p-4 border border-slate-700 hover:border-primary transition-all cursor-pointer">
+<div class="flex flex-col items-center gap-2">
+<svg class="w-8 h-8" viewBox="0 0 24 24" fill="#FAE100">
+<path d="M12 3C6.486 3 2 6.262 2 10.5c0 2.545 1.604 4.778 4.027 6.17-.172.641-.642 2.384-.744 2.76-.126.463.17.457.36.332.142-.093 2.29-1.537 3.147-2.113C9.79 17.879 10.88 18 12 18c5.514 0 10-3.262 10-7.5S17.514 3 12 3z"/>
+</svg>
+<p class="text-xs text-slate-400">카카오톡</p>
+</div>
+</a>
+</div>
+</footer>
+</main>
+<!-- Sticky Bottom Summary -->
+<div class="fixed bottom-0 left-0 right-0 z-[60] p-4">
+<div class="max-w-[480px] mx-auto glass-card rounded-2xl shadow-2xl p-4 border border-white/10 ring-1 ring-black/5">
+<div class="flex items-center justify-between mb-3">
+<div>
+<p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">장바구니</p>
+<p id="cart-count" class="text-sm font-medium">0개 제품</p>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Total</p>
+<p id="bottom-total-price" class="text-2xl font-black text-primary">₩0</p>
+</div>
+</div>
+<div class="mb-2 bg-orange-500/20 border border-orange-500/50 rounded-lg px-3 py-1.5">
+<p class="text-center text-[10px] text-orange-300 font-bold">
+🚚 택배 배송 불가 | 방문수령/화물용달만 가능
+</p>
+</div>
+<button onclick="requestQuote()" class="w-full bg-primary text-white font-bold rounded-lg py-3 px-6 shadow-lg shadow-primary/20 hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+견적 신청하기
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<p class="text-center text-[10px] text-slate-500 mt-2">※ 세금(VAT) 및 운송비 별도 금액입니다.</p>
+</div>
+</div>
+
+<script>
+// 파이프 가격 데이터 (1본당 가격, 1본 = 6m)
+const PIPE_LENGTH_PER_UNIT = 5970; // mm (실제 재단 가능 길이: 5m 97cm, 로스 고려)
+const PIPE_PRICES = {
+    '30x20': 16500, // 1본당 가격 (원)
+    '30x30': 22000,
+    '40x40': 30000,
+    '50x50': 40000
+};
+
+// 색상 가격 계산 함수 (가로 사이즈별 동적 가격)
+function getColorPrice(color, width) {
+    if (color === 'black-matte') {
+        return 0;
+    }
+
+    if (color === 'white-gloss') {
+        if (width <= 1200) return 3000;
+        if (width <= 1500) return 5000;
+        if (width <= 1800) return 7000;
+        if (width <= 2000) return 10000;
+        return 30000; // 2000 초과는 30000원
+    }
+
+    return 0;
+}
+
+// 보강대 가격
+const REINFORCEMENT_PRICES = {
+    'top': 4000,    // 상부 보강대 (1개당)
+    'leg': 15000    // 다리(하부) 보강대 (1세트 2개당)
+};
+
+// 각관별 중량 (kg/m) - 1.2t 두께 기준
+const PIPE_WEIGHTS = {
+    '30x20': 1.08,
+    '30x30': 1.35,
+    '40x40': 1.78,
+    '50x50': 2.24
+};
+
+let quantity = 1;
+let cart = []; // 장바구니
+let cartIdCounter = 0;
+
+// 커스텀 제품 추가
+function addCustomProduct() {
+    const width = parseFloat(document.getElementById('width-input').value);
+    const depth = parseFloat(document.getElementById('depth-input').value);
+    const height = parseFloat(document.getElementById('height-input').value);
+
+    if (!width || !depth || !height || width <= 0 || depth <= 0 || height <= 0) {
+        alert('⚠️ 모든 규격을 올바르게 입력해주세요.');
+        return;
+    }
+
+    const widthSize = getSelectedValue('width-size') || '30x20';
+    const depthSize = getSelectedValue('depth-size') || '30x20';
+    const heightSize = getSelectedValue('height-size') || '40x40';
+    const color = getSelectedValue('color-pick') || 'black-matte';
+    const colorName = color === 'black-matte' ? '검정 무광' : '화이트 유광';
+
+    // 보강대
+    const topReinforcementCount = parseInt(document.getElementById('top-reinforcement').value) || 0;
+    const legReinforcementCount = parseInt(document.getElementById('leg-reinforcement').value) || 0;
+
+    // 규격품 체크
+    const isStandardProduct = (
+        widthSize === '30x20' && width <= 1190 &&
+        depthSize === '30x20' && depth <= 700 &&
+        ['30x30', '40x40'].includes(heightSize) && height <= 680
+    );
+
+    let basePrice = 0;
+
+    if (isStandardProduct) {
+        // 규격품 고정 가격
+        if (width <= 700 && depth <= 700) {
+            basePrice = 28000;
+        } else {
+            basePrice = 35000;
+        }
+    } else {
+        // 맞춤 제작 프레임 가격 (1mm당 단가 기준)
+        // 기준: 2000×700×720 = 총 길이 8280mm
+        const referenceTotalLength = (2000 * 2) + (700 * 2) + (720 * 4); // 8280mm
+
+        // 가로와 세로 중 더 큰 사이즈를 기준으로 단가 결정
+        const frameSizes = ['30x20', '30x30', '40x40', '50x50'];
+        const widthLevel = frameSizes.indexOf(widthSize);
+        const depthLevel = frameSizes.indexOf(depthSize);
+        const maxFrameLevel = Math.max(widthLevel, depthLevel);
+        const maxFrameSize = frameSizes[maxFrameLevel];
+
+        // 가로/세로 각관 사이즈별 기준 가격 (2000×700×720 기준)
+        const referencePrices = {
+            '30x20': 65000,
+            '30x30': 78000,
+            '40x40': 105000,
+            '50x50': 150000
+        };
+
+        // 1mm당 단가 계산
+        const pricePerMm = referencePrices[maxFrameSize] / referenceTotalLength;
+
+        // 실제 총 길이 계산
+        const actualTotalLength = (width * 2) + (depth * 2) + (height * 4);
+
+        // 최종 가격 = 총 길이 × 1mm당 단가
+        basePrice = Math.round(actualTotalLength * pricePerMm);
+    }
+
+    // 보강대 가격
+    const reinforcementPrice = (topReinforcementCount * REINFORCEMENT_PRICES.top) +
+                                (legReinforcementCount * REINFORCEMENT_PRICES.leg);
+
+    // 최종 가격 (천원 단위 반올림)
+    basePrice = Math.round((basePrice + reinforcementPrice) / 1000) * 1000;
+
+    // 제품 정보 구성
+    let productName = '맞춤 제작 프레임';
+    if (isStandardProduct) {
+        if (width <= 700 && depth <= 700) {
+            productName += ' (규격품 2인)';
+        } else {
+            productName += ' (규격품 4인)';
+        }
+    }
+
+    let specs = `${width} × ${depth} × ${height}`;
+    if (topReinforcementCount > 0 || legReinforcementCount > 0) {
+        specs += ' (보강대';
+        if (topReinforcementCount > 0) specs += ` 상부${topReinforcementCount}개`;
+        if (legReinforcementCount > 0) specs += ` 하부${legReinforcementCount}세트`;
+        specs += ')';
+    }
+
+    const product = {
+        id: cartIdCounter++,
+        type: 'custom',
+        name: productName,
+        specs: specs,
+        basePrice: basePrice,
+        color: color,
+        colorName: colorName,
+        quantity: 1,
+        isStandard: isStandardProduct,
+        width: width  // 가로 사이즈 저장 (동적 색상 가격 계산용)
+    };
+
+    cart.push(product);
+    updateCartDisplay();
+
+    alert('✅ 견적서에 추가되었습니다!');
+}
+
+// 규격품 추가
+function addStandardProduct(type) {
+    let name, specs, basePrice;
+
+    switch(type) {
+        case 'storage-2':
+            name = '수정통 부착가능 프레임 (2인)';
+            specs = '700 이하 × 700 이하 × 680';
+            basePrice = 28000;
+            break;
+        case 'storage-4':
+            name = '수정통 부착가능 프레임 (4인)';
+            specs = '1180 이하 × 700 이하 × 680';
+            basePrice = 35000;
+            break;
+        case 'basic-2':
+            name = '기본형 테이블 프레임 (2인)';
+            specs = '700 이하 × 700 이하 × 680';
+            basePrice = 28000;
+            break;
+        case 'basic-4':
+            name = '기본형 테이블 프레임 (4인)';
+            specs = '1180 이하 × 700 이하 × 680';
+            basePrice = 35000;
+            break;
+    }
+
+    const product = {
+        id: cartIdCounter++,
+        type: type,
+        name: name,
+        specs: specs,
+        basePrice: basePrice,
+        color: 'black-matte',
+        colorName: '검정 무광',
+        quantity: 1,
+        isStandard: true,
+        width: type.includes('2') ? 700 : 1180  // 규격품 가로 사이즈
+    };
+
+    cart.push(product);
+    updateCartDisplay();
+}
+
+// 장바구니 항목 제거
+function removeCartItem(id) {
+    cart = cart.filter(item => item.id !== id);
+    updateCartDisplay();
+}
+
+// 장바구니 비우기
+function clearCart() {
+    if (cart.length === 0) return;
+    if (confirm('모든 제품을 삭제하시겠습니까?')) {
+        cart = [];
+        updateCartDisplay();
+    }
+}
+
+// 수량 변경
+function changeCartQuantity(id, delta) {
+    const item = cart.find(i => i.id === id);
+    if (item) {
+        item.quantity = Math.max(1, item.quantity + delta);
+        updateCartDisplay();
+    }
+}
+
+// 색상 변경
+function changeCartColor(id, color) {
+    const item = cart.find(i => i.id === id);
+    if (item) {
+        item.color = color;
+        item.colorName = color === 'black-matte' ? '검정 무광' : '화이트 유광';
+        updateCartDisplay();
+    }
+}
+
+// 장바구니 표시 업데이트
+function updateCartDisplay() {
+    const cartItemsContainer = document.getElementById('cart-items');
+
+    if (cart.length === 0) {
+        cartItemsContainer.innerHTML = `
+            <div class="text-center py-8 text-slate-500">
+                <span class="material-symbols-outlined text-4xl mb-2">shopping_cart</span>
+                <p class="text-sm">위에서 규격품을 선택하거나<br>직접 규격을 입력해주세요</p>
+            </div>
+        `;
+        document.getElementById('cart-total-price').textContent = '₩0';
+        return;
+    }
+
+    let totalPrice = 0;
+    let html = '';
+
+    cart.forEach(item => {
+        const colorPrice = getColorPrice(item.color, item.width || 1200);
+        const itemTotal = (item.basePrice + colorPrice) * item.quantity;
+        totalPrice += itemTotal;
+
+        // 화이트 유광 가격 표시 텍스트 (동적)
+        const whiteGlossPrice = getColorPrice('white-gloss', item.width || 1200);
+        const whiteGlossPriceText = whiteGlossPrice > 0 ? `+₩${whiteGlossPrice.toLocaleString()}` : '';
+
+        html += `
+            <div class="bg-[#1c2127] rounded-lg p-4 border border-slate-700">
+                <div class="flex justify-between items-start mb-3">
+                    <div>
+                        <p class="font-bold text-slate-200">${item.name}</p>
+                        <p class="text-xs text-primary mt-1">${item.specs} ${item.isStandard ? '🏷️ 규격품' : ''}</p>
+                    </div>
+                    <button onclick="removeCartItem(${item.id})" class="text-slate-500 hover:text-red-400 transition-colors">
+                        <span class="material-symbols-outlined text-sm">close</span>
+                    </button>
+                </div>
+
+                <!-- 색상 선택 -->
+                <div class="mb-3">
+                    <p class="text-xs text-slate-400 mb-2">색상</p>
+                    <div class="flex gap-2">
+                        <button onclick="changeCartColor(${item.id}, 'black-matte')"
+                                class="flex-1 py-2 px-3 rounded text-xs ${item.color === 'black-matte' ? 'bg-primary text-white' : 'bg-[#111418] text-slate-400'} transition-all">
+                            검정 무광
+                        </button>
+                        <button onclick="changeCartColor(${item.id}, 'white-gloss')"
+                                class="flex-1 py-2 px-3 rounded text-xs ${item.color === 'white-gloss' ? 'bg-primary text-white' : 'bg-[#111418] text-slate-400'} transition-all">
+                            화이트 유광 <span class="text-green-400">${whiteGlossPriceText}</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 수량 및 가격 -->
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center bg-[#111418] rounded-lg p-1 border border-slate-800">
+                        <button onclick="changeCartQuantity(${item.id}, -1)" class="size-7 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-sm">remove</span>
+                        </button>
+                        <span class="w-10 text-center font-bold text-sm">${item.quantity}</span>
+                        <button onclick="changeCartQuantity(${item.id}, 1)" class="size-7 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-sm">add</span>
+                        </button>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-xs text-slate-500">단가: ₩${(item.basePrice + colorPrice).toLocaleString()}</p>
+                        <p class="text-lg font-bold text-primary">₩${itemTotal.toLocaleString()}</p>
+                    </div>
+                </div>
+            </div>
+        `;
+    });
+
+    cartItemsContainer.innerHTML = html;
+
+    // 부가세 포함 여부 확인
+    const includeVAT = document.getElementById('include-vat')?.checked || false;
+    const finalPrice = includeVAT ? Math.round(totalPrice * 1.1) : totalPrice;
+
+    // 총 금액 표시
+    document.getElementById('cart-total-price').textContent = '₩' + finalPrice.toLocaleString('ko-KR');
+
+    // 부가세 안내 문구 업데이트
+    const vatNotice = document.getElementById('vat-notice');
+    if (vatNotice) {
+        vatNotice.textContent = includeVAT ? '※ 부가세 포함 / 운송비 별도' : '※ 부가세 및 운송비 별도';
+    }
+
+    // 하단 바 업데이트
+    document.getElementById('cart-count').textContent = `${cart.length}개 제품`;
+    document.getElementById('bottom-total-price').textContent = '₩' + finalPrice.toLocaleString('ko-KR');
+}
+
+// 프리셋 적용
+function applyPreset(width, depth, height) {
+    document.getElementById('width-input').value = width;
+    document.getElementById('depth-input').value = depth;
+    document.getElementById('height-input').value = height;
+
+    // 보강대 초기화 (선택사항)
+    // document.getElementById('top-reinforcement').value = 0;
+    // document.getElementById('leg-reinforcement').value = 0;
+
+    updateEstimate();
+
+    // 부드러운 스크롤
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// 수량 변경
+function changeQuantity(delta) {
+    quantity = Math.max(1, quantity + delta);
+    document.getElementById('quantity-display').textContent = quantity;
+    updateEstimate();
+}
+
+// 보강대 수량 변경
+function changeReinforcement(type, delta) {
+    const input = document.getElementById(`${type}-reinforcement`);
+    const currentValue = parseInt(input.value) || 0;
+    const newValue = Math.max(0, Math.min(10, currentValue + delta));
+    input.value = newValue;
+    updateEstimate();
+}
+
+// 선택된 라디오 버튼 값 가져오기
+function getSelectedValue(name) {
+    const selected = document.querySelector(`input[name="${name}"]:checked`);
+    return selected ? selected.value : null;
+}
+
+// 견적 계산 및 업데이트
+function updateEstimate() {
+    // 입력값 가져오기
+    const width = parseFloat(document.getElementById('width-input').value) || 0;
+    const depth = parseFloat(document.getElementById('depth-input').value) || 0;
+    const height = parseFloat(document.getElementById('height-input').value) || 0;
+
+    // 유효성 검사
+    if (width <= 0 || depth <= 0 || height <= 0) {
+        document.getElementById('specs-display').textContent = '규격을 입력해주세요';
+        document.getElementById('total-price').textContent = '₩0';
+        document.getElementById('unit-price').textContent = '단가: ₩0';
+        document.getElementById('materials-display').textContent = '규격을 입력하면 재료 정보가 표시됩니다';
+        return;
+    }
+
+    // 선택된 각관 사이즈
+    const widthSize = getSelectedValue('width-size') || '30x20';
+    const depthSize = getSelectedValue('depth-size') || '30x20';
+    const heightSize = getSelectedValue('height-size') || '30x20';
+
+    // 선택된 색상
+    const color = getSelectedValue('color-pick') || 'black-matte';
+    const colorName = color === 'black-matte' ? '검정 무광' : '화이트 유광';
+
+    // 화이트 유광 가격 라벨 업데이트 (가로 사이즈별 동적 가격)
+    const whiteGlossPrice = getColorPrice('white-gloss', width);
+    const whiteGlossPriceLabel = document.getElementById('white-gloss-price-label');
+    if (whiteGlossPriceLabel) {
+        whiteGlossPriceLabel.textContent = `+${whiteGlossPrice.toLocaleString()}원`;
+    }
+
+    // 각 부분별 총 길이 계산 (mm)
+    const widthTotalLength = width * 2;  // 가로 2개
+    const depthTotalLength = depth * 2;  // 세로 2개
+    const heightTotalLength = height * 4; // 다리 4개
+
+    // 가격 계산
+    let basePrice = 0;
+    let pipeDetails = [];
+
+    // 가로 가격 (본당 계산)
+    const widthRoundedLength = Math.ceil(widthTotalLength / 10) * 10;
+    const widthUnitsNeeded = Math.ceil(widthRoundedLength / PIPE_LENGTH_PER_UNIT);
+    const widthPrice = widthUnitsNeeded * PIPE_PRICES[widthSize];
+    basePrice += widthPrice;
+    pipeDetails.push(`가로 ${widthSize.toUpperCase()} ${widthRoundedLength}mm (${widthUnitsNeeded}본)`);
+
+    // 세로 가격 (본당 계산)
+    const depthRoundedLength = Math.ceil(depthTotalLength / 10) * 10;
+    const depthUnitsNeeded = Math.ceil(depthRoundedLength / PIPE_LENGTH_PER_UNIT);
+    const depthPrice = depthUnitsNeeded * PIPE_PRICES[depthSize];
+    basePrice += depthPrice;
+    pipeDetails.push(`세로 ${depthSize.toUpperCase()} ${depthRoundedLength}mm (${depthUnitsNeeded}본)`);
+
+    // 다리 가격 (1mm당 계산)
+    const heightRoundedLength = Math.ceil(heightTotalLength / 10) * 10;
+    const heightPricePerMm = PIPE_PRICES[heightSize] / PIPE_LENGTH_PER_UNIT;
+    const heightPrice = heightRoundedLength * heightPricePerMm;
+    basePrice += heightPrice;
+    pipeDetails.push(`다리 ${heightSize.toUpperCase()} ${heightRoundedLength}mm (1mm당)`);
+
+
+    // 규격품 체크 및 고정 가격 적용
+    const isStandardProduct = (
+        widthSize === '30x20' && width <= 1190 &&
+        depthSize === '30x20' && depth <= 700 &&
+        ['30x30', '40x40'].includes(heightSize) && height <= 680
+    );
+
+    if (isStandardProduct) {
+        // 규격품 고정 가격 적용
+        if (width <= 700 && depth <= 700) {
+            basePrice = 28000;  // 700×700 이하
+        } else {
+            basePrice = 35000;  // 1190×700 이하
+        }
+    }
+
+    // 색상 추가 비용 (가로 사이즈별 동적 계산)
+    const colorExtraPrice = getColorPrice(color, width);
+
+    // 보강대 가격 계산
+    const topReinforcementCount = parseInt(document.getElementById('top-reinforcement').value) || 0;
+    const legReinforcementCount = parseInt(document.getElementById('leg-reinforcement').value) || 0;
+    const reinforcementPrice = (topReinforcementCount * REINFORCEMENT_PRICES.top) +
+                                (legReinforcementCount * REINFORCEMENT_PRICES.leg);
+
+    // 단가 (1개당 가격, 1000원 단위 반올림)
+    const unitPrice = Math.round((basePrice + colorExtraPrice + reinforcementPrice) / 1000) * 1000;
+
+    // 총 가격 (수량 적용)
+    const totalPrice = unitPrice * quantity;
+
+    // 총 재료 길이 및 중량 계산
+    const totalLength = widthTotalLength + depthTotalLength + heightTotalLength;
+
+    // 각 파이프별 중량 계산 (실제 사용 길이 기준)
+    const widthWeight = (widthTotalLength / 1000) * PIPE_WEIGHTS[widthSize];
+    const depthWeight = (depthTotalLength / 1000) * PIPE_WEIGHTS[depthSize];
+    const heightWeight = (heightTotalLength / 1000) * PIPE_WEIGHTS[heightSize];
+    const estimatedWeight = widthWeight + depthWeight + heightWeight;
+
+    // UI 업데이트
+    document.getElementById('specs-display').textContent = `${width} x ${depth} x ${height} (mm)`;
+
+    // 각관 사이즈 부위별 표시
+    let pipeInfo = '';
+    if (widthSize === depthSize && depthSize === heightSize) {
+        // 모두 같은 경우
+        pipeInfo = `${widthSize.toUpperCase()}`;
+    } else {
+        // 다른 경우 부위별로 표시
+        const pipeParts = [];
+        pipeParts.push(`가로 ${widthSize.toUpperCase()}`);
+        pipeParts.push(`세로 ${depthSize.toUpperCase()}`);
+        pipeParts.push(`다리 ${heightSize.toUpperCase()}`);
+        pipeInfo = pipeParts.join(', ');
+    }
+
+    // 보강대 정보 추가
+    let detailsText = `각관: ${pipeInfo} | 색상: ${colorName}`;
+    if (topReinforcementCount > 0 || legReinforcementCount > 0) {
+        const reinforcementInfo = [];
+        if (topReinforcementCount > 0) reinforcementInfo.push(`상부 ${topReinforcementCount}개`);
+        if (legReinforcementCount > 0) reinforcementInfo.push(`하부 ${legReinforcementCount}세트`);
+        detailsText += ` | 보강대: ${reinforcementInfo.join(', ')}`;
+    }
+    if (isStandardProduct) {
+        detailsText += ' | 🏷️ 규격품';
+    }
+    document.getElementById('details-display').textContent = detailsText;
+
+    // 재료 정보 상세 표시
+    const materialsInfo = `필요 파이프: ${pipeDetails.join(', ')} | 사용 ${(totalLength / 1000).toFixed(1)}m | 중량 약 ${estimatedWeight.toFixed(1)}kg`;
+    document.getElementById('materials-display').textContent = materialsInfo;
+
+    document.getElementById('unit-price').textContent = `단가: ${formatPrice(unitPrice)}`;
+    document.getElementById('total-price').textContent = formatPrice(totalPrice);
+
+    // 상세 견적서 업데이트
+    updateDetailedEstimate(width, depth, height, pipeInfo, colorName, pipeDetails, basePrice,
+                          colorExtraPrice, reinforcementPrice, topReinforcementCount,
+                          legReinforcementCount, unitPrice, totalPrice, isStandardProduct);
+}
+
+// 상세 견적서 업데이트
+function updateDetailedEstimate(width, depth, height, pipeInfo, colorName, pipeDetails,
+                                basePrice, colorExtraPrice, reinforcementPrice,
+                                topCount, legCount, unitPrice, totalPrice, isStandard) {
+    // 견적서 섹션 표시
+    document.getElementById('estimate-breakdown').style.display = 'block';
+
+    // 규격품 배지
+    const badge = document.getElementById('standard-badge');
+    if (isStandard) {
+        badge.classList.remove('hidden');
+    } else {
+        badge.classList.add('hidden');
+    }
+
+    // 기본 정보
+    document.getElementById('est-specs').textContent = `${width} × ${depth} × ${height} mm`;
+    document.getElementById('est-pipe-size').textContent = pipeInfo;
+    document.getElementById('est-color').textContent = colorName;
+
+    // 재료비
+    document.getElementById('est-material-total').textContent = formatPrice(Math.round(basePrice));
+
+    // 추가 옵션
+    const optionsSection = document.getElementById('est-options-section');
+    const hasOptions = colorExtraPrice > 0 || reinforcementPrice > 0;
+
+    if (hasOptions) {
+        optionsSection.style.display = 'block';
+        let optionsHTML = '';
+
+        if (colorExtraPrice > 0) {
+            optionsHTML += `<div class="flex justify-between text-sm mb-2">
+                <span class="text-slate-400">색상 추가 (화이트 유광)</span>
+                <span class="font-mono">${formatPrice(colorExtraPrice)}</span>
+            </div>`;
+        }
+
+        if (topCount > 0) {
+            optionsHTML += `<div class="flex justify-between text-sm mb-2">
+                <span class="text-slate-400">상부 보강대 ${topCount}개</span>
+                <span class="font-mono">${formatPrice(topCount * 4000)}</span>
+            </div>`;
+        }
+
+        if (legCount > 0) {
+            optionsHTML += `<div class="flex justify-between text-sm mb-2">
+                <span class="text-slate-400">하부 보강대 ${legCount}세트</span>
+                <span class="font-mono">${formatPrice(legCount * 15000)}</span>
+            </div>`;
+        }
+
+        document.getElementById('est-options').innerHTML = optionsHTML;
+        document.getElementById('est-option-total').textContent = formatPrice(Math.round(colorExtraPrice + reinforcementPrice));
+    } else {
+        optionsSection.style.display = 'none';
+    }
+
+    // 최종 금액
+    document.getElementById('est-unit-price').textContent = formatPrice(unitPrice);
+    document.getElementById('est-quantity').textContent = quantity;
+    document.getElementById('est-total-price').textContent = formatPrice(totalPrice);
+}
+
+// 가격 포맷팅
+function formatPrice(price) {
+    return '₩' + price.toLocaleString('ko-KR');
+}
+
+// 견적 신청
+function requestQuote() {
+    if (cart.length === 0) {
+        alert('⚠️ 제품을 선택해주세요.');
+        return;
+    }
+
+    let message = '[한결스틸 프레임 견적 요청]\n\n';
+
+    let totalPrice = 0;
+    cart.forEach((item, index) => {
+        const colorPrice = getColorPrice(item.color, item.width || 1200);
+        const itemTotal = (item.basePrice + colorPrice) * item.quantity;
+        totalPrice += itemTotal;
+
+        message += `${index + 1}. ${item.name}\n`;
+        message += `   규격: ${item.specs}\n`;
+        message += `   색상: ${item.colorName}\n`;
+        message += `   수량: ${item.quantity}개\n`;
+        message += `   금액: ₩${itemTotal.toLocaleString()}\n\n`;
+    });
+
+    // 부가세 포함 여부 확인
+    const includeVAT = document.getElementById('include-vat')?.checked || false;
+    const finalPrice = includeVAT ? Math.round(totalPrice * 1.1) : totalPrice;
+
+    if (includeVAT) {
+        message += `소계: ₩${totalPrice.toLocaleString()}\n`;
+        message += `부가세(10%): ₩${Math.round(totalPrice * 0.1).toLocaleString()}\n`;
+        message += `총 금액(VAT 포함): ₩${finalPrice.toLocaleString()}\n\n`;
+    } else {
+        message += `총 금액: ₩${totalPrice.toLocaleString()}\n`;
+        message += `(부가세 별도)\n\n`;
+    }
+
+    message += '※ 견적 문의를 주셔서 감사합니다.\n담당자가 확인 후 연락드리겠습니다.';
+
+    // 임시로 alert 표시 (실제로는 카카오톡 API나 이메일 연동)
+    if (confirm('견적 신청을 하시겠습니까?\n\n' + message)) {
+        alert('✅ 견적 신청이 완료되었습니다!\n담당자가 곧 연락드리겠습니다.');
+
+        // 실제 구현 시:
+        // - 카카오톡 비즈니스 메시지 전송
+        // - 이메일 전송
+        // - 서버로 데이터 전송
+    }
+}
+
+// 페이지 로드 시 초기 견적 계산
+document.addEventListener('DOMContentLoaded', function() {
+    updateEstimate();
+    updateCartDisplay();
+
+    // 입력값 제한 (입력 완료 후 검증)
+    const inputs = document.querySelectorAll('input[type="number"]');
+    inputs.forEach(input => {
+        input.addEventListener('blur', function() {
+            const min = parseFloat(this.min);
+            const max = parseFloat(this.max);
+            const value = parseFloat(this.value);
+
+            if (!this.value || value < min) {
+                this.value = min;
+                updateEstimate();
+            }
+            if (value > max) {
+                this.value = max;
+                updateEstimate();
+            }
+        });
+    });
+});
+</script>
+</body></html>
